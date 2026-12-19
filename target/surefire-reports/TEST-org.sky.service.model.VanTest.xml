@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.sky.service.model.VanTest" time="0.064" tests="6" errors="0" skipped="0" failures="0">
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="org.sky.service.model.VanTest" time="0.055" tests="6" errors="0" skipped="0" failures="0">
   <properties>
     <property name="java.specification.version" value="26"/>
     <property name="sun.jnu.encoding" value="UTF-8"/>
@@ -10,12 +10,11 @@
     <property name="user.timezone" value="Europe/Moscow"/>
     <property name="os.name" value="Linux"/>
     <property name="java.vm.specification.version" value="26"/>
-    <property name="user.country" value="US"/>
     <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
     <property name="sun.boot.library.path" value="/home/kilobytik/.sdkman/candidates/java/26.0.2-amzn/lib"/>
-    <property name="sun.java.command" value="/home/kilobytik/JavaLab3/SkyService/target/surefire/surefirebooter-20261219163108505_3.jar /home/kilobytik/JavaLab3/SkyService/target/surefire 2026-12-19T16-31-08_439-jvmRun1 surefire-20261219163108505_1tmp surefire_0-20261219163108505_2tmp"/>
+    <property name="sun.java.command" value="/home/kilobytik/JavaLab3/SkyService/target/surefire/surefirebooter-20261219175202999_3.jar /home/kilobytik/JavaLab3/SkyService/target/surefire 2026-12-19T17-52-02_913-jvmRun1 surefire-20261219175202999_1tmp surefire_0-20261219175202999_2tmp"/>
     <property name="jdk.debug" value="release"/>
-    <property name="test" value="org.sky.service.model.VanTest"/>
     <property name="surefire.test.class.path" value="/home/kilobytik/JavaLab3/SkyService/target/test-classes:/home/kilobytik/JavaLab3/SkyService/target/classes:/home/kilobytik/.m2/repository/org/projectlombok/lombok/1.18.48/lombok-1.18.48.jar:/home/kilobytik/.m2/repository/net/datafaker/datafaker/3.0.0/datafaker-3.0.0.jar:/home/kilobytik/.m2/repository/org/yaml/snakeyaml/2.7/snakeyaml-2.7.jar:/home/kilobytik/.m2/repository/com/github/curious-odd-man/rgxgen/3.1/rgxgen-3.1.jar:/home/kilobytik/.m2/repository/com/googlecode/libphonenumber/libphonenumber/9.0.44/libphonenumber-9.0.44.jar:/home/kilobytik/.m2/repository/org/slf4j/slf4j-api/2.0.20/slf4j-api-2.0.20.jar:/home/kilobytik/.m2/repository/ch/qos/logback/logback-classic/1.5.38/logback-classic-1.5.38.jar:/home/kilobytik/.m2/repository/ch/qos/logback/logback-core/1.5.38/logback-core-1.5.38.jar:/home/kilobytik/.m2/repository/org/junit/jupiter/junit-jupiter/5.14.5/junit-jupiter-5.14.5.jar:/home/kilobytik/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.14.5/junit-jupiter-api-5.14.5.jar:/home/kilobytik/.m2/repository/org/opentest4j/opentest4j/1.3.0/opentest4j-1.3.0.jar:/home/kilobytik/.m2/repository/org/junit/platform/junit-platform-commons/1.14.5/junit-platform-commons-1.14.5.jar:/home/kilobytik/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/home/kilobytik/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.14.5/junit-jupiter-params-5.14.5.jar:/home/kilobytik/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.14.5/junit-jupiter-engine-5.14.5.jar:/home/kilobytik/.m2/repository/org/junit/platform/junit-platform-engine/1.14.5/junit-platform-engine-1.14.5.jar:"/>
     <property name="sun.cpu.endian" value="little"/>
     <property name="user.home" value="/home/kilobytik"/>
@@ -27,9 +26,9 @@
     <property name="basedir" value="/home/kilobytik/JavaLab3/SkyService"/>
     <property name="java.vm.compressedOopsMode" value="Zero based"/>
     <property name="line.separator" value="&#10;"/>
-    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
     <property name="java.specification.name" value="Java Platform API Specification"/>
-    <property name="surefire.real.class.path" value="/home/kilobytik/JavaLab3/SkyService/target/surefire/surefirebooter-20261219163108505_3.jar"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="surefire.real.class.path" value="/home/kilobytik/JavaLab3/SkyService/target/surefire/surefirebooter-20261219175202999_3.jar"/>
     <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
     <property name="java.runtime.version" value="26.0.2+10-FR"/>
     <property name="user.name" value="kilobytik"/>
@@ -40,7 +39,6 @@
     <property name="file.encoding" value="UTF-8"/>
     <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
     <property name="java.vendor.version" value="Corretto-26.0.2.10.1"/>
-    <property name="maven.ext.class.path" value="/home/kilobytik/.vscode/extensions/oracle.oracle-java-27.0.1/nbcode/java/maven-nblib/netbeans-eventspy.jar"/>
     <property name="localRepository" value="/home/kilobytik/.m2/repository"/>
     <property name="java.vendor.url.bug" value="https://github.com/corretto/corretto-26/issues/"/>
     <property name="java.io.tmpdir" value="/tmp"/>
@@ -58,10 +56,10 @@
     <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
     <property name="java.class.version" value="70.0"/>
   </properties>
-  <testcase name="shouldCalculateCorporateVanPriceWithLicensesAndDiscount" classname="org.sky.service.model.VanTest" time="0.03"/>
-  <testcase name="shouldThrowInvalidSubscriptionExceptionOnBlankOwnerName" classname="org.sky.service.model.VanTest" time="0.003"/>
-  <testcase name="shouldThrowPromoCodeExpiredExceptionForExpiredPromo" classname="org.sky.service.model.VanTest" time="0.003"/>
-  <testcase name="shouldThrowInvalidSubscriptionExceptionOnNegativePrice" classname="org.sky.service.model.VanTest" time="0.003"/>
-  <testcase name="shouldCalculateUserVanPriceWithSizeLoadersAndPromo" classname="org.sky.service.model.VanTest" time="0.002"/>
-  <testcase name="shouldBuildUserVanWithOptionsViaSuperBuilder" classname="org.sky.service.model.VanTest" time="0.001"/>
+  <testcase name="shouldCalculateCorporateVanPriceWithLicensesAndDiscount" classname="org.sky.service.model.VanTest" time="0.027"/>
+  <testcase name="shouldThrowInvalidSubscriptionExceptionOnBlankOwnerName" classname="org.sky.service.model.VanTest" time="0.002"/>
+  <testcase name="shouldThrowPromoCodeExpiredExceptionForExpiredPromo" classname="org.sky.service.model.VanTest" time="0.004"/>
+  <testcase name="shouldThrowInvalidSubscriptionExceptionOnNegativePrice" classname="org.sky.service.model.VanTest" time="0.002"/>
+  <testcase name="shouldCalculateUserVanPriceWithSizeLoadersAndPromo" classname="org.sky.service.model.VanTest" time="0.001"/>
+  <testcase name="shouldBuildUserVanWithOptionsViaSuperBuilder" classname="org.sky.service.model.VanTest" time="0.002"/>
 </testsuite>

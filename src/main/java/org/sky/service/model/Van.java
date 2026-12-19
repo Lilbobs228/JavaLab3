@@ -44,6 +44,19 @@ public abstract class Van {
     @Builder.Default
     private final List<PromoCode> appliedPromos = new ArrayList<>();
 
+    protected Van(VanBuilder<?, ?> builder) {
+        this(builder.ownerName, builder.model, builder.basePrice, builder.size, builder.balance);
+        if (builder.loaderHours$set) {
+            this.loaderHours = builder.loaderHours$value;
+        }
+        if (builder.appliedLoaders$set && builder.appliedLoaders$value != null) {
+            this.appliedLoaders.addAll(builder.appliedLoaders$value);
+        }
+        if (builder.appliedPromos$set && builder.appliedPromos$value != null) {
+            this.appliedPromos.addAll(builder.appliedPromos$value);
+        }
+    }
+
     protected Van(String ownerName, String model, double basePrice, String size, double balance) {
         if (!Double.isFinite(basePrice) || basePrice <= 0) {
             throw new InvalidSubscriptionException(

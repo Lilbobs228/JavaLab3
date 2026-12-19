@@ -18,9 +18,24 @@ public class CorporateVan extends Van {
     private final double discountRate;
     private double creditLimit;
 
+    protected CorporateVan(CorporateVanBuilder<?, ?> builder) {
+        super(builder);
+        validateCorporateFields(builder.activeLicensesCount, builder.discountRate, builder.creditLimit);
+        this.activeLicensesCount = builder.activeLicensesCount;
+        this.discountRate = builder.discountRate;
+        this.creditLimit = builder.creditLimit;
+    }
+
     public CorporateVan(String ownerName, String model, double basePrice, String size,
                         int activeLicensesCount, double discountRate, double balance, double creditLimit) {
         super(ownerName, model, basePrice, size, balance);
+        validateCorporateFields(activeLicensesCount, discountRate, creditLimit);
+        this.activeLicensesCount = activeLicensesCount;
+        this.discountRate = discountRate;
+        this.creditLimit = creditLimit;
+    }
+
+    private static void validateCorporateFields(int activeLicensesCount, double discountRate, double creditLimit) {
         if (activeLicensesCount < 1) {
             throw new InvalidSubscriptionException(
                     "Количество фургонов в корпоративном заказе должно быть не меньше 1! Передано: "
@@ -34,9 +49,6 @@ public class CorporateVan extends Van {
             throw new InvalidSubscriptionException(
                     "Кредитный лимит не может быть отрицательным! Передано: " + creditLimit);
         }
-        this.activeLicensesCount = activeLicensesCount;
-        this.discountRate = discountRate;
-        this.creditLimit = creditLimit;
     }
 
     public CorporateVan(String ownerName, String model, double basePrice, String size, int activeLicensesCount) {

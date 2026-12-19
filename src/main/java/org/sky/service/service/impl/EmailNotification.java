@@ -1,0 +1,21 @@
+package org.sky.service.service.impl;
+
+import lombok.extern.slf4j.Slf4j;
+import org.sky.service.service.NotificationService;
+
+import java.util.regex.Pattern;
+
+@Slf4j
+public class EmailNotification implements NotificationService {
+    private static final Pattern EMAIL_PATTERN =
+            Pattern.compile("^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\\.[A-Za-z]{2,}$");
+
+    @Override
+    public void sendNotification(String message, String recipient) {
+        if (recipient == null || !EMAIL_PATTERN.matcher(recipient).matches()) {
+            log.warn("Некорректный Email: {}. Письмо не отправлено.", recipient);
+            return;
+        }
+        log.info("[EMAIL] На адрес <{}> отправлено письмо: {}", recipient, message);
+    }
+}
